@@ -1,0 +1,1 @@
+Release Summary can be found (here)[https://github.com/sammulto/DogDates/blob/327fc1b3c7f0f80445073171450c2526006d7b6e/COMP%204350%20-%20Release%20Summary%20-%20Google%20Docs.pdf].
